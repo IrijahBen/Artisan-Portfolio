@@ -1,6 +1,3 @@
-
-
-```markdown
 # 🛠️ Oluwaseun Plumbing Services - Professional Portfolio
 
 A modern, high-converting digital storefront and booking platform built for a professional plumbing business based in Lagos, Nigeria. This web application highlights the plumber's expertise, showcases completed projects, and provides a seamless, interactive way for clients to book appointments or request 24/7 emergency services.
